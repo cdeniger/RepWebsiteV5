@@ -5,6 +5,7 @@
   # Use https://search.nixos.org/packages to find packages
   packages = [
     pkgs.nodejs_22
+    pkgs.gh
   ];
 
   # Sets environment variables in the workspace
@@ -43,3 +44,4 @@
     };
   };
 }
+# Trigger reload
